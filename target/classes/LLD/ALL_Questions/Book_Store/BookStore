@@ -1,0 +1,103 @@
+LLD
+Design an Online Bookstore System that allows customers to browse books, manage a cart, place orders, make payments, and submit reviews, while admins manage inventory.
+
+Functional Requirements
+User Management
+- Customer: browse books, add to cart, place orders, make payments, write reviews
+- Admin: manage books and inventory
+- Each user has id, name, email
+
+Book & Inventory
+- Book: id, title, author, price
+- Inventory tracks stock
+- Admin can add/update books and stock
+
+Cart
+- One cart per customer
+- Multiple books with quantities
+- Add/remove items
+
+Order
+- Created from cart
+- Multiple order items
+- Status: CREATED, CONFIRMED, SHIPPED, CANCELLED
+
+Payment
+- One payment per order
+- Status: PENDING, SUCCESS, FAILED
+
+Reviews
+- Customer can rate and review books
+
+Non-Functional Requirements
+- OOP, SOLID
+- Extensible and maintainable
+- Pure domain model
+
+Solution Approach
+(Core domains, user hierarchy, cart design, order lifecycle, payment handling, reviews, design principles)
+
+Interview Closing Summary
+Modeled around core entities with clear separation and extensibility.
+
+
+
+------------------------------------------------------------------------------------------------
+From now on, remember  use Saved LLD response format or interview-ready plain-text LLD format-> will do 3 things mentioned below:
+
+1.>Be delivered only as a downloadable file which includes
+i>Short LLD Question
+ii>Functional Requirements
+iii>Non-Functional Requirements
+iv>Interview-style solution explanation
+2>Always include generated images(don't skip must do,generate image of LLD on the basis of the above solution files)
+3> ALso give atleast 2 Online / basic request flow diagram (end-to-end flow)
+NOTE: Maintain concise, interview-focused wording (no unnecessary theory)
+
+
+generate image of LLD on the basis of the above solution files
+
+-------------------------------------------------------------------------------------------------------------
+LLD Question (Short & Precise)
+Design an Online Bookstore System that allows customers to browse books, manage a cart, place orders, make payments, and submit reviews, while admins manage inventory.
+
+Functional Requirements
+User Management
+- Customer: browse books, add to cart, place orders, make payments, write reviews
+- Admin: manage books and inventory
+- Each user has id, name, email
+
+Book & Inventory
+- Book: id, title, author, price
+- Inventory tracks stock
+- Admin can add/update books and stock
+
+Cart
+- One cart per customer
+- Multiple books with quantities
+- Add/remove items
+
+Order
+- Created from cart
+- Multiple order items
+- Status: CREATED, CONFIRMED, SHIPPED, CANCELLED
+
+Payment
+- One payment per order
+- Status: PENDING, SUCCESS, FAILED
+
+Reviews
+- Customer can rate and review books
+
+Non-Functional Requirements
+- OOP, SOLID
+- Extensible and maintainable
+- Pure domain model
+
+Solution Approach
+(Core domains, user hierarchy, cart design, order lifecycle, payment handling, reviews, design principles)
+
+Interview Closing Summary
+Modeled around core entities with clear separation and extensibility.
+
+

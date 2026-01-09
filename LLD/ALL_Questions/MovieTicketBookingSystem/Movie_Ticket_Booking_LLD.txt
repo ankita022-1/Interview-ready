@@ -1,0 +1,103 @@
+LLD Question (Short & Precise)
+Design a Movie Ticket Booking System that allows users to view movies, shows, select seats, and book tickets.
+
+Functional Requirements
+
+User
+- User has userId and name
+- User can book tickets for a show
+
+Movie
+- Movie has movieId and title
+
+Theater
+- Theater has theaterId and name
+- Theater contains multiple screens
+
+Screen
+- Screen has screenId
+- Screen contains multiple seats
+
+Seat
+- Seat has seatId and seatStatus
+- Seat status can be AVAILABLE or BOOKED
+
+Show
+- Show represents a movie running on a screen at a specific time
+- Show maintains seat availability
+
+Booking
+- Booking is created by a user for a show
+- Booking contains selected seats
+- Booking confirms seat reservation
+
+SeatStatus
+- Enum to represent seat availability state
+
+Non-Functional Requirements
+- Pure object-oriented domain model
+- Clear separation of responsibilities
+- Extensible design (pricing, payments, cancellation)
+- No UI, DB, or framework dependency
+- Readable and interview-friendly
+
+Solution Approach (How to Explain in Interview)
+
+1. Identify Core Domains
+The core domains are:
+- User
+- Movie
+- Theater / Screen / Seat
+- Show
+- Booking
+
+Each domain maps directly to a class from the codebase.
+
+2. Movie and Theater Structure
+Movie represents movie metadata.
+Theater aggregates multiple screens.
+Screen further aggregates seats.
+This hierarchical structure mirrors the physical layout of a cinema.
+
+3. Seat and SeatStatus
+Seat represents a physical seat.
+SeatStatus enum cleanly models availability.
+This avoids boolean flags and keeps state explicit.
+
+4. Show Design
+Show connects Movie and Screen.
+It represents a time-bound execution of a movie.
+Seat availability is managed at the show level.
+
+5. Booking Flow
+User creates a Booking for a Show.
+Booking locks selected seats.
+This ensures bookings are isolated and traceable.
+
+6. Demo Class
+MovieBookingShowDemo acts as the driver class.
+It demonstrates object creation and booking flow.
+
+7. Design Principles Applied
+
+Single Responsibility
+Each class models one real-world concept.
+
+Open/Closed
+New features like pricing or payment can be added without changing core entities.
+
+Encapsulation
+Seat status changes only through booking flow.
+
+Loose Coupling
+Entities communicate through object references, not global state.
+
+Interview Closing Summary (Very Important)
+
+“I modeled the system using real-world entities like Movie, Theater, Screen, Seat, and Show, used enums for explicit state handling, and kept booking logic isolated to ensure clarity, extensibility, and maintainability.”
+
+Likely Follow-Up Questions (Be Ready)
+- How would you handle concurrent seat booking?
+- How would you add payments?
+- How would you support booking cancellation?
+- How would you scale for multiple theaters?

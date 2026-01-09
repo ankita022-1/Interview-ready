@@ -10,8 +10,8 @@ import java.util.List;
 import java.util.Map;
 
 public class ParkingFloorManager {
-    List<ParkingFloor> floors;
-    private final Map<String, ParkingTicket> activeTickets;
+    List<LLD.ParkingLot.ParkingFloor> floors;
+    private final Map<String, LLD.ParkingLot.Charges.ParkingTicket> activeTickets;
     private final FeeStrategy feeStrategy;
 
     public ParkingFloorManager(FeeStrategy feeStrategy) {

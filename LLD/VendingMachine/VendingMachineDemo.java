@@ -3,9 +3,9 @@ package LLD.VendingMachine;
 public class VendingMachineDemo {
 
     public static void main(String[] args) {
-        VendingMachineManager vm = new VendingMachineManager();
-        Item chips = new Item("Chips", 25);
-        Item soda = new Item("Soda", 35);
+        LLD.VendingMachine.VendingMachineManager vm = new LLD.VendingMachine.VendingMachineManager();
+        LLD.VendingMachine.Item chips = new Item("Chips", 25);
+        LLD.VendingMachine.Item soda = new LLD.VendingMachine.Item("Soda", 35);
 
         vm.getInventory().addItem(chips, 5);
         vm.getInventory().addItem(soda, 3);

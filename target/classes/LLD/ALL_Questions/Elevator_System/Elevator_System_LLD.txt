@@ -1,0 +1,49 @@
+
+LLD Question
+Design a multi-elevator system that efficiently handles floor requests, assigns elevators optimally, and processes movement requests in real time.
+
+Functional Requirements
+- Support multiple elevators in a building
+- Handle external requests (floor + direction)
+- Handle internal requests (destination floor)
+- Assign the best elevator for each request
+- Move elevators up/down and stop at requested floors
+- Maintain elevator state (current floor, direction, pending requests)
+
+Non-Functional Requirements
+- Low latency in request assignment
+- Scalable to N elevators and floors
+- Thread-safe request handling
+- Maintainable and extensible design
+
+Interview-Style Solution Explanation
+
+Core Components
+1. Elevator
+   Represents a single elevator car.
+   Maintains currentFloor, direction, and request queue.
+
+2. Request
+   Encapsulates a floor request.
+   Contains source floor, destination floor, and direction.
+
+3. Direction
+   Enum with UP, DOWN, IDLE.
+
+4. ElevatorManager
+   Central coordinator that assigns requests to elevators.
+
+5. ElevatorDemo
+   Driver class to simulate system behavior.
+
+Request Flow
+User -> ElevatorManager -> Elevator -> Floor Stop
+
+Design Decisions
+- Separation of concerns
+- Manager-based scheduling
+- Enum-driven movement logic
+
+Scalability
+- Supports multiple elevators
+- Scheduling strategy can be extended
