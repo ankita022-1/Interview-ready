@@ -1,0 +1,26 @@
+LLD Question (Short & Precise)
+Design a Splitwise-like expense sharing system that allows users to add shared expenses, split them among participants, and track balances.
+
+Functional Requirements
+1. User can be added to the system.
+2. User can add an expense with multiple participants.
+3. Support equal split of expenses.
+4. Track how much each user owes or is owed.
+5. Maintain balance sheet per user.
+6. Show net balance for each user.
+
+Non-Functional Requirements
+1. Accurate financial calculations.
+2. Low latency expense operations.
+3. Scalable to many users and expenses.
+4. Consistent balance updates.
+5. Thread-safe expense processing.
+
+Interview-Style Solution Explanation
+Each User has an associated BalanceSheet.
+Expense contains amount, paidBy user, and list of splits.
+Split defines how expense is divided (EqualSplit supported).
+ExpenseService handles expense creation and balance updates.
+When an expense is added, balances of all involved users are updated.
+System maintains net balances instead of individual transactions.
+Design is modular, extensible for new split types, and interview-ready.

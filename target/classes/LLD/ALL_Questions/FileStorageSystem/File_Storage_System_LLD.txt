@@ -1,0 +1,55 @@
+
+LLD Question
+Design an in-memory File Storage System that supports files and folders, user permissions, and basic file operations.
+
+Functional Requirements
+- Create files and folders
+- Read and write file content
+- Support hierarchical folder structure
+- Manage users and permissions (READ, WRITE, EXECUTE)
+- List directory contents
+
+Non-Functional Requirements
+- Fast in-memory access
+- Scalable design for large directory trees
+- Maintainable and extensible OOP design
+- Thread-safe operations (optional)
+
+Interview-Style Solution Explanation
+
+Core Components
+1. FileSystemEntity (Abstract)
+   - Common base for File and Folder
+   - Contains id, name, owner, permissions
+
+2. File
+   - Stores content in memory
+   - Supports read and write operations
+
+3. Folder
+   - Maintains list of child FileSystemEntity
+   - Supports add, remove, and list operations
+
+4. User
+   - Represents a system user
+   - Used for permission validation
+
+5. PermissionType (Enum)
+   - READ, WRITE, EXECUTE
+
+6. FileSystemManager
+   - Central API layer
+   - Handles permission checks
+   - Coordinates file and folder operations
+
+Request Flow
+User -> FileSystemManager -> Permission Check -> File/Folder -> Response
+
+Design Decisions
+- Composite pattern for folder-file hierarchy
+- Enum-based permission handling
+- Centralized manager simplifies access control
+
+Scalability Notes
+- Can extend to disk-backed or distributed storage
+- ACLs, versioning, and quotas can be added later

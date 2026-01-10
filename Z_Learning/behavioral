@@ -1,0 +1,45 @@
+1.> Debugging a Complex Production Issue
+When I face a complex production issue, I first assess its impact to prioritize the response.
+I gather logs, metrics, and monitoring data, and try to reproduce the issue safely.
+Then, I isolate the problem by narrowing down the affected module or service, using debugging and tracing.
+Once the root cause is identified, I apply a tested fix carefully, deploy safely, and perform a post-mortem to prevent recurrence.
+This approach helps me stay calm, minimize impact, and improve system reliability.
+
+2️⃣ Ensuring Scalability & Maintainability
+I ensure scalability and maintainability by writing modular, clean code following SOLID principles, using proper design patterns, and decoupling components.
+I optimize database queries, leverage caching, and design services to handle growth.
+I write tests and maintain documentation so the code is safe to change and easy for future developers to extend.
+For larger systems, I use microservices and stateless design to enable horizontal scaling, ensuring the system can evolve without becoming brittle.
+
+3> Describe a time when you disagreed with a technical decision — how did you handle it?
+I gathered data and shared my concerns with examples—highlighting potential issues like increased deployment risk and difficulty in testing.
+I proposed an alternative approach using a more modular design that aligned better with our future scaling needs.
+We discussed the trade-offs as a team, and while not all of my suggestions were adopted, we agreed on a compromise that improved separation of concerns without delaying delivery.
+The experience taught me the importance of respectful communication, backing opinions with reasoning, and aligning technical decisions with business priorities.
+
+4> What motivates you the most in your role as a software developer?
+What motivates me most as a software developer is solving real-world problems and seeing the impact of my work on users.
+I enjoy breaking down complex problems, designing clean and efficient solutions, and continuously improving system performance and reliability.
+I’m also strongly motivated by learning—working with scalable systems, new technologies, and getting feedback from peers helps me grow as an engineer.
+Knowing that my work contributes to a reliable product and adds real value keeps me engaged and driven.
+
+5> How do you handle tight deadlines or changing requirements?
+
+
+6> What kind of team culture helps you perform your best?
+   When working with tight deadlines or changing requirements, I focus on clear prioritization and communication.
+   I break the work into smaller tasks, identify the critical path, and deliver a minimal but reliable solution first.
+
+   If requirements change, I assess the impact, discuss trade-offs with stakeholders, and adapt the design without compromising code quality.
+   I stay flexible, manage time effectively, and ensure continuous testing so changes don’t introduce regressions.
+   This approach helps me meet deadlines while still maintaining stability and quality.
+
+7> What kind of team culture helps you perform your best?
+I perform best in a team culture that values open communication, collaboration, and mutual respect.
+I appreciate environments where ideas can be discussed openly, feedback is constructive, and decisions are made transparently.
+
+A culture that encourages ownership and accountability motivates me to take responsibility for my work, while also knowing that support is available when needed.
+I also value teams that promote learning, knowledge sharing, and continuous improvement, as that helps both the product and the people grow.
+
+
+

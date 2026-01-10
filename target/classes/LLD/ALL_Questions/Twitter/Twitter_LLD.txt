@@ -1,0 +1,24 @@
+LLD Question (Short & Precise)
+Design a simplified Twitter-like system that allows users to post tweets and view a timeline of tweets.
+
+Functional Requirements
+1. User can register in the system.
+2. User can post a tweet.
+3. User can view tweets posted by users.
+4. Maintain tweet content and timestamp.
+5. Display tweets in reverse chronological order.
+
+Non-Functional Requirements
+1. Low latency tweet posting and fetching.
+2. Scalable for large number of users.
+3. Thread-safe tweet operations.
+4. Consistent ordering of tweets.
+5. High availability.
+
+Interview-Style Solution Explanation
+User represents a system user.
+Tweet stores tweetId, userId, content, and timestamp.
+TwitterService handles posting and fetching tweets.
+Tweets are stored in an in-memory list or map keyed by user.
+Timeline fetch sorts tweets by timestamp in descending order.
+Design is simple, modular, and suitable for interview discussion.

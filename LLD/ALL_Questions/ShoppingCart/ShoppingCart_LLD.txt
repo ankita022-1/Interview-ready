@@ -1,0 +1,25 @@
+LLD Question (Short & Precise)
+Design an Online Shopping Cart system that allows users to browse products, add or remove items from a cart, view cart details, and perform checkout.
+
+Functional Requirements
+1. User can browse available products.
+2. User can add products to cart.
+3. User can remove products from cart.
+4. Cart maintains product quantity and price.
+5. User can view cart summary.
+6. User can checkout cart.
+
+Non-Functional Requirements
+1. Low latency cart operations.
+2. Thread-safe cart updates.
+3. Scalable for multiple concurrent users.
+4. Consistent pricing during cart session.
+5. Fault-tolerant cart operations.
+
+Interview-Style Solution Explanation
+Each user owns a ShoppingCart instance.
+ShoppingCart maintains a list of CartItem objects.
+Each CartItem maps a Product with quantity.
+Cart operations (add, remove, update) are performed per user session.
+Checkout computes total price and finalizes the order.
+The design is simple, extensible, and interview-ready.

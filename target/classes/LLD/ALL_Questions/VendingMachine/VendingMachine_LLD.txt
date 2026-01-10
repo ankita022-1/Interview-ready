@@ -1,0 +1,27 @@
+LLD Question (Short & Precise)
+Design a Vending Machine system that allows users to select items, insert coins, dispense products, and manage inventory using state-based behavior.
+
+Functional Requirements
+1. User can view available items and prices.
+2. User can select an item.
+3. User can insert coins.
+4. Machine dispenses item when sufficient amount is inserted.
+5. Machine returns change if applicable.
+6. Maintain item inventory.
+7. Handle out-of-stock scenarios.
+
+Non-Functional Requirements
+1. Consistent and correct state transitions.
+2. Low latency for user interactions.
+3. Thread-safe operations.
+4. Extensible for new item types or states.
+5. Reliable inventory management.
+
+Interview-Style Solution Explanation
+VendingMachineManager acts as the main controller.
+Machine behavior is modeled using the State pattern.
+States include IdleState, HasMoneyState, and DispensingState.
+Each state defines valid actions and transitions.
+Inventory manages items and stock count.
+Coin represents inserted currency.
+State-based design avoids conditional complexity and is easy to extend.
